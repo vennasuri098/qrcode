@@ -1,0 +1,3 @@
+import qrcode
+img=qrcode.make("https://www.google.com/search?sca_esv=be8787612219e51a&sxsrf=AAbL-n4wYQva8qyutQSI9MIkE3SyExTzqQ:1773729240475&udm=2&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpaEWjvZ2Py1XXV8d8kvlI3o6iwGk6Iv1tRbZIBNIBs-5-bUj3iBl-UxHsANYwOkWWQqZAJJdwuRaSoLHfELMHAQFneUwKM50jpvR31gPoPKND8akQVgLBVTEo53fw1z5raJTC8s1v3NluXpvgoyxRB5GEiIHiTiOmlY36mL4n1wm75zEksHpxaN-QJIsqxMOKB23Tg&q=a+smiley+monkey&sa=X&ved=2ahUKEwjfo7mqqKaTAxWrTmwGHzsQtKgLegQIFRAB")
+img.show()
